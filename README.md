@@ -1,16 +1,45 @@
-## Hi there 👋
+# 👋 Hi, I'm Thiago Guilherme
 
-<!--
-**ThiagoGuiherme/ThiagoGuiherme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | AI Automation Engineer | Full Stack Developer
 
-Here are some ideas to get you started:
+🇧🇷 Brazil
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build scalable web applications, AI-powered business solutions and automation systems.
+
+---
+
+## 🚀 Tech Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,php,js,html,css,mysql,git,docker,linux,vscode,github" />
+</p>
+
+---
+
+## 🤖 AI & Automation
+
+- OpenAI API
+- AI Agents
+- Prompt Engineering
+- REST APIs
+- Business Automation
+
+---
+
+## ⭐ Featured Projects
+
+🚍 School Radius System
+
+🍽️ Restaurant POS System
+
+🎉 CW Festas & Eventos
+
+---
+
+## 📫 Contact
+
+📧 thiagoostrovski@gmail.com
+
+💼 LinkedIn
+
+🌎 Remote Worldwide
